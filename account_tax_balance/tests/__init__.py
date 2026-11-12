@@ -2,3 +2,4 @@
 
 from . import test_account_tax_balance
 from . import test_tour
+from . import test_known_amounts
